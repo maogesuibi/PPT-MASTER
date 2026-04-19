@@ -1,0 +1,80 @@
+# PPT PLUX 配置文件示例
+# 复制此文件到项目目录并重命名为 pptplux.yaml
+
+# ============================================
+# AI 图片生成设置
+# ============================================
+# 提供商选择: openai, stability, custom
+ai_image_provider: openai
+
+# API 密钥 (建议使用环境变量 PPTPLUX_AI_IMAGE_API_KEY)
+ai_image_api_key: null
+
+# 自定义 API 端点 (用于代理或私有部署)
+ai_image_api_base: null
+
+# 模型选择
+# OpenAI: dall-e-3, dall-e-2
+# Stability: stable-diffusion-xl-1024-v1-0, stable-image-core
+ai_image_model: dall-e-3
+
+# ============================================
+# AI 内容处理设置
+# ============================================
+ai_content_provider: openai
+
+# API 密钥 (建议使用环境变量 PPTPLUX_AI_CONTENT_API_KEY)
+ai_content_api_key: null
+
+# 自定义 API 端点
+ai_content_api_base: null
+
+# 模型选择
+# OpenAI: gpt-4o, gpt-4o-mini, gpt-4-turbo
+ai_content_model: gpt-4o-mini
+
+# ============================================
+# AI 功能开关
+# ============================================
+ai_features:
+  # 结构转换: 将文档结构转换为幻灯片
+  structure_transform: true
+
+  # 标题优化: 使用 AI 改写幻灯片标题
+  title_optimization: false
+
+  # 摘要生成: 为长文本生成摘要
+  summary_generation: false
+
+  # 文本简化: 将长段落转为要点列表
+  text_simplification: false
+
+  # 图片建议: 根据内容推荐配图
+  image_suggestion: true
+
+  # 演讲备注: 自动生成演讲提示
+  speaker_notes: false
+
+# ============================================
+# 默认路径设置
+# ============================================
+# 默认 PPT 模板路径
+default_template: null
+
+# 默认输出目录
+output_directory: null
+
+# ============================================
+# 输出设置
+# ============================================
+# 是否生成标题页
+generate_title_slide: true
+
+# 最大幻灯片数量 (null = 不限制)
+max_slides: null
+
+# 默认图片尺寸 [宽, 高]
+image_size: [800, 600]
+
+# 出错时是否继续处理
+continue_on_error: true
